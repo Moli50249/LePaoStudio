@@ -1,0 +1,20 @@
+# Local runtime data (settings, route library, history, logs, map tiles)
+data/
+
+# Build intermediates
+build_tmp/
+build_dist/
+*.spec
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Local / editor files
+.venv/
+.idea/
+.vscode/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
